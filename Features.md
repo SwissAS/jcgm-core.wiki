@@ -122,7 +122,7 @@ X: unsupported
 | 4 | 3 | POLYMARKER | O | 
 | 4 | 4 | TEXT | O | Append text is not supported
 | 4 | 5 | RESTRICTED TEXT | O | 
-| 4 | 6 | APPEND TEXT | X | 
+| 4 | 6 | APPEND TEXT | O | 
 | 4 | 7 | POLYGON | O | 
 | 4 | 8 | POLYGON SET | O | 
 | 4 | 9 | CELL ARRAY | ~ | Only cell arrays with orthogonal axis are supported
