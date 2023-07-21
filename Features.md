@@ -120,7 +120,7 @@ X: unsupported
 | 4 | 1 | POLYLINE | O | 
 | 4 | 2 | DISJOINT POLYLINE | O | 
 | 4 | 3 | POLYMARKER | O | 
-| 4 | 4 | TEXT | O | Append text is not supported
+| 4 | 4 | TEXT | O | 
 | 4 | 5 | RESTRICTED TEXT | O | 
 | 4 | 6 | APPEND TEXT | O | 
 | 4 | 7 | POLYGON | O | 
